@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href='https://fonts.googleapis.com/css?family=Outfit' rel='stylesheet'>
+    <link href="../css/index.css" rel="stylesheet">
+    <style>
+
+img {
+  vertical-align: middle;
+}
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1300px;
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: rgb(172, 167, 167);
+  opacity: 2px;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  text-decoration: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 20s;
+}
+
+@keyframes fade {
+  from {opacity: 1} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 768px) {
+  .prev, .next {font-size: 11px}
+}
+</style>
+</head>
+<body>
+<header class="navbar">
+    <div class="logo"><img src="../Images/car logo text.png" width="200px"></div>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li>
+        <a href="#">Cars</a>
+        <ul>
+          <li><a href="pickup_car.html">Pickup Cars</a></li>
+          <li><a href="van_car.html">Van Cars</a></li>
+          <li><a href="saloon_car.html">Saloon Cars</a></li>
+          <li><a href="off_road_car.html">Off Road Cars</a></li>
+          <li><a href="sport_car.html">Spots Cars</a></li>
+        </ul>
+      </li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-icons">
+    <i class="fa fa-search"></i>
+    <a href="booking.html"><i class="fa fa-shopping-cart"></i></a>
+    <a href="login.html"><i class="fa fa-user"></i></a>
+  </div>
+</header>
+
+
+<div class="slideshow-container">
+
+<div class="mySlides fade">
+  <img src="../Images/header 1.png" width="100%" height="900px" >
+</div>
+
+<div class="mySlides fade">
+  <img src="../Images/header 2.png" width="100%" height="900px">
+</div>
+
+<div class="mySlides fade">
+  <img src="../Images/header 3.png" width="100%" height="900px">
+</div>
+
+<div class="mySlides fade">
+  <img src="../Images/header 4.png" width="100%" height="900px">
+</div>
+
+<div class="mySlides fade">
+  <img src="../Images/header 5.png" width="100%" height="900px">
+</div>
+
+<a class="prev" onclick="plusSlides(-1)">❮ Previes</a>
+<a class="next" onclick="plusSlides(1)">Next ❯ </a>
+</div>
+
+<div class="header1 mt-5">
+  <form class="search-box">
+    <div class="form-group">
+      <label for="departure">Departure</label>
+      <select id="departure">
+        <option>Coimbatore, Tirupur</option>
+        <option>Chennai</option>
+        <option>Bangalore</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="return">Return Location</label>
+      <select id="return">
+        <option>Coimbatore, Tirupur</option>
+        <option>Chennai</option>
+        <option>Bangalore</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="pickup">Pickup Date Time</label>
+      <input type="datetime-local" id="pickup" value="2025-05-01T12:00">
+    </div>
+
+    <div class="form-group">
+      <label for="return-date">Return Date Time</label>
+      <input type="datetime-local" id="return-date" value="2025-05-05T23:00">
+    </div>
+
+    <button type="submit" class="search-btn"><a href="saloon_car.html">Search</a></button>
+  </form>
+  </div>
+
+  <h1 class="fw-bold text-center mt-5">Explore Trusted Car Brands</h1>
+  <h5 class="text-center">Rides you know, Brands you trust.</h5><br><br>
+
+<div class="d-flex">
+  <div class="car-box">
+    <img src="../Images/q3-exterior-right-front-three-quarter-93480 1.png" alt="Audi Car">
+    <div class="logo"><span><img src="../Images/car logo1.png"></span>
+    </div>
+  </div>
+
+  <div class="car-box">
+    <img src="../Images/compass-exterior-right-front-three-quarter-78 1.png" alt="jeep">
+    <div class="logo"><span><img src="../Images/car logo2.png"></span>
+    </div>
+  </div>
+
+  <div class="car-box">
+    <img src="../Images/image 30.png" alt="Car">
+    <div class="logo"><span><img src="../Images/car logo7.png"></span>
+    </div>
+  </div>
+
+  <div class="car-box">
+    <img src="../Images/image 70.png" alt="Car">
+    <div class="logo"><span><img src="../Images/car logo8.png"></span>
+    </div>
+  </div>
+
+  <div class="car-box">
+    <img src="../Images/image 34.png" alt="Car">
+    <div class="logo"><span><img src="../Images/car logo9.png"></span>
+    </div>
+  </div>
+</div><br><br>
+
+<h1 class="fw-bold text-center mt-5">Drive the Way You Want</h1>
+  <h5 class="text-center">Your ride, Your style.</h5><br><br>
+
+<div class="d-flex">
+  <div class="car-box1">
+    <img src="../Images/image 32.png" alt="saloon">
+    <h3>Saloon</h3>
+    </div>
+
+  <div class="car-box1">
+    <img src="../Images/image 31.png" alt="Suv">
+    <h3>SUV</h3>
+    </div>
+
+    <div class="car-box1">
+    <img src="../Images/image 35.png" alt="van">
+    <h3>Van</h3>
+    </div>
+
+    <div class="car-box1">
+    <img src="../Images/41da191d6fbfe3fbd0b5d55d57600112 1.png" alt="pickup">
+    <h3>Pickup</h3>
+    </div>
+  </div>
+</div><br><br>
+
+<div class="d-flex">
+  <div class="car-box1">
+    <img src="../Images/image 40.png" alt="Spots">
+    <h3>Spots</h3>
+    </div>
+
+  <div class="car-box1">
+    <img src="../Images/image 36.png" alt="Off Road">
+    <h3>Off Road</h3>
+    </div>
+
+    <div class="car-box1">
+    <img src="../Images/image 39.png" alt="Hatchback">
+    <h3>Hatchback</h3>
+    </div>
+
+    <div class="car-box1">
+    <img src="../Images/image 37.png" alt="roster">
+    <h3>Roster</h3>
+    </div>
+  </div>
+</div><br><br>
+
+<h1 class="fw-bold text-center mt-5">Most Popular Rides</h1>
+  <h5 class="text-center">Top cars, top experirnces.</h5><br><br>
+
+<section class="car-grid">
+  <!-- Card Example 1 -->
+  <div class="car-card">
+    <img src="../Images/image 27.png" alt="toyoto">
+    <h3>Toyota Fortuner 2023</h3>
+    <p class="price">1,800<span>/day</span></p>
+    <div class="specs">
+      <span>4,000 km</span>
+      <span>Manual</span>
+      <span>7 Person</span>
+      <span>Electric</span>
+    </div>
+    <div class="rating">
+      <i class="fa fa-star"></i> <span style="color: black;">4.7</span>
+      <button class="rent-btn">Rent Now</button>
+    </div>
+  </div>
+
+  <!-- Card Example 2 -->
+  <div class="car-card">
+    <img src="../Images/image 28.png" alt="Nissan">
+    <h3>Nissan Maxima Platinum 2024</h3>
+    <p class="price">2,300<span>/day</span></p>
+    <div class="specs">
+      <span>6,000 km</span>
+      <span>Auto</span>
+      <span>4 Person</span>
+      <span>Electric</span>
+    </div>
+    <div class="rating">
+      <i class="fa fa-star"></i> <span style="color: black;">4.9</span>
+      <button class="rent-btn">Rent Now</button>
+    </div>
+  </div>
+
+  <!-- Card Example 3 -->  
+  <div class="car-card">
+    <img src="../Images/image 29.png" alt="skoda">
+    <h3>Skoda Kodiaq Platinum 2025</h3>
+    <p class="price">1,800<span>/day</span></p>
+    <div class="specs">
+      <span>5,000 km</span>
+      <span>Auto</span>
+      <span>4 Person</span>
+      <span>Electric</span>
+    </div>
+    <div class="rating">
+      <i class="fa fa-star"></i> <span style="color: black;">5.0</span>
+      <button class="rent-btn">Rent Now</button>
+    </div>
+  </div>
+</section>
+
+<h1 class="fw-bold text-center mt-5">Popular Cars, Ready to Drive</h1>
+  <h5 class="text-center">These cars are in demand don't wait, book today!</h5><br><br>
+
+<div class="d-flex">
+  <div class="col-md-5 ms-5">
+    <h1 class="fw-bold">Audi Q7</h1>
+  <h4 class="fw-bold">These cars are in demand don't wait, book today!</h4><br>
+  <h5 class="home">The Audi Q7 is where power meets elegance. With bold design, advanced technology and the confidence of quattro all-wheel drive it
+    offers a driving experience that's both luxurious and thrilling. Spacious, sophisticated and unmistakably Audi-this is the SUV that redefines
+    what it means to arrive.
+  </h5><br>
+  <button class="btn1"><a href="pricing.html">Explore</a></button>
+  </div>
+
+  <div class="col-md-5 ms-5">
+    
+  </div>
+</div><br><br>  
+
+<div class="d-flex">
+  <div class="col-md-5 ms-5">
+    
+  </div>
+
+  <div class="col-md-5 ms-5">
+    <h1 class="fw-bold">BMW M2</h1>
+    <h4 class="fw-bold">Pure Power, Perfect Control.</h4><br>
+    <h5 class="home">The new BMW M2 is a compact powerhouse built for purists. With a turbocharged inline-6 engine, rear-wheel drive 
+      and aggressive M styling, it delivers raw performance and precise handling in every turn. From the track to the street, the M2 is a 
+      engineered for those who crave the ultimate driving thrill-without compromise.
+  </h5><br>
+  <button class="btn1"><a href="van_car.html">Explore</a></button>
+  </div>
+</div><br><br> 
+
+<div class="d-flex">
+  <div class="col-md-5 ms-5">
+    <h1 class="fw-bold">MINI Cooper</h1>
+  <h4 class="fw-bold">Iconic Style,Electrifying Spirit.</h4><br>
+  <h5 class="home">The 2025 MINI Cooper blends classic charm with cutting-edge innovation. With its unmistakable design, agile handling and 
+    advanced digital cockpit, it's more than a car-it's an attitude. Whether you're zipping through city streets or hitting the open road, the 
+    new MINI delivers big fun in a compact package.
+  </h5><br>
+  <button class="btn1"><a href="off_road_car.html">Explore</a></button>
+  </div>
+
+  <div class="col-md-5 ms-5">
+    
+  </div>
+</div><br><br>  
+
+<div class="d-flex car-logo">
+  <img src="../Images/car logo1.png" alt="car logo">
+  <img src="../Images/car logo2.png" alt="car logo">
+  <img src="../Images/car logo3.png" alt="car logo">
+  <img src="../Images/car logo4.png" alt="car logo">
+  <img src="../Images/car logo5.png" alt="car logo">
+  <img src="../Images/car logo6.png" alt="car logo">
+  <img src="../Images/car logo7.png" alt="car logo">
+  <img src="../Images/car logo8.png" alt="car logo">
+  <img src="../Images/car logo9.png" alt="car logo">
+</div>
+
+<h1 class="fw-bold text-center mt-5">Frequently Asked Questions</h1>
+<h5 class="text-center">Everything You Need to Know Before You Hit the Road</h5><br><br>
+
+  <div class="faq-container">
+    <div class="faq-item">
+      <button class="faq-question">What do I need to rent a car?</button>
+      <div class="faq-answer">
+        You need a valid driver’s license, a government-issued ID, and a credit/debit card for payment. The minimum age is usually 21, 
+        depending on the car type. International renters may need extra documentation.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Can I rent a specific car model?</button>
+      <div class="faq-answer">
+        Yes, you can choose a specific brand or model when booking, based on Availability. We offer a wide range of options, including
+        BMW,Audi and MINI. Availability may vary, so booking early is recommended.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Is insurance included in the rental price?</button>
+      <div class="faq-answer">
+        Basic insurance is included in the rental. Additional coverage options are available for extra protection. Always check the details 
+        of your insurance coverage before confirming your booking.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Can I return the car at a different locations?</button>
+      <div class="faq-answer">
+        Yes, we offer one-way rentals between select locations. Additional fees may apply and availability depends on the locations chosen. 
+        Check availability when booking your rental.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What happens if I need to cancel my reservation?</button>
+      <div class="faq-answer">
+        You can cancel for free up to 24 hours before pickup. Cancellations within 24 hours may incur a fee. You can cancel directly through your
+        account or by contacting customer support.
+      </div>
+    </div>
+  </div>
+
+<!-- footer --> 
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-column">
+      <h4>KNOW</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="about.html">About Strada Luxe</a></li>
+        <li><a href="about.html">Bulk Order & Booking Events</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>TERMS & CONDITIONS</h4>
+      <ul>
+        <li><a href="#">FAQ'S</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Delivery & Return Policies</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>CONTACT US</h4>
+      <p>For Sale: Stradaluxe@co.in</p>
+      <p>Call: +91 1234567890</p>
+      <p>For Complaints: 1800 2421 2421</p>
+      <p>Chat Time: Our Team is Available<br>
+         From Monday to Saturday from<br>
+         9.00AM to 8.00PM
+      </p>
+      <p>For Complaints: Stradaluxecc.com</p>
+    </div>
+
+    <div class="footer-column">
+      <h4>DOWNLOAD APP</h4>
+      <img src="../Images/App-Store-and-Google-Play-Badges-PNG.png" width="230px">
+    </div>
+
+    <div class="footer-column">
+      <h4>FOLLOW US</h4>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/accounts/login/?hl=en"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.facebook.com/TwitterInc/"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <hr>
+  <p class="footer-copy">Copyright &copy; 2025 All Rights Reserved.</p>
+</footer>
+
+<script src="../js/inedx.js"></script>
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+
+<script>
+const questions = document.querySelectorAll(".faq-question");
+  questions.forEach(q => {
+      q.addEventListener("click", () => {
+        q.classList.toggle("active");
+      });
+  });
+</script>
+
+</body>
+</html>

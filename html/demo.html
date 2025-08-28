@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audi Q7 Showcase</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 40px;
+      background: #f9f9f9;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* Left Text Section */
+    .text-section {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .text-section h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    .text-section h3 {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .text-section p {
+      line-height: 1.6;
+      color: #444;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: #00bdd6;
+      color: #000;
+      font-weight: bold;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #0099aa;
+    }
+
+    /* Right Images Section */
+    .image-section {
+      flex: 1.2;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      grid-template-rows: auto auto;
+      gap: 20px;
+      min-width: 320px;
+    }
+
+    .image-section img {
+      width: 100%;
+      height: 100%;
+      border-radius: 14px;
+      display: block;
+    }
+
+    .image-large {
+      grid-row: span 2;
+    }
+
+    @media(max-width: 900px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .image-section {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="container">
+    <!-- Left Text Section -->
+    <div class="text-section">
+      <h1>Audi Q7</h1>
+      <h3><b>Command Attention, Drive Prestige.</b></h3>
+      <p>
+        The Audi Q7 is where power meets elegance. With bold design, advanced technology,
+        and the confidence of quattro all-wheel drive, it offers a driving experience
+        that’s both luxurious and thrilling. Spacious, sophisticated, and unmistakably Audi—
+        this is the SUV that redefines what it means to arrive.
+      </p>
+      <button class="btn">Explore</button>
+    </div>
+
+    <!-- Right Image Section -->
+    <div class="image-section">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Audi Front" class="image-large">
+      <img src="https://images.unsplash.com/photo-1616788551421-6f0c47d82f9e" alt="Audi Wheel">
+      <img src="https://images.unsplash.com/photo-1616788072209-6f0a3dbeea8d" alt="Audi Interior">
+    </div>
+  </div>
+
+</body>
+</html>
